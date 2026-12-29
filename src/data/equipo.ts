@@ -9,7 +9,7 @@ export const miembrosEquipo: MiembroEquipo[] = [
   {
     id: 1,
     slug: "angel-fierro",
-    name: "Juan Ángel Fierro Suarez",
+    name: "Juan Ángel Fierro",
     cargo: "Socio Fundador y Director",
     area: "Derecho de la Empresa, comercio y consumo",
     foto: angelFierro.src,
