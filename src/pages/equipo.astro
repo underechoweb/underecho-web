@@ -27,8 +27,8 @@ const description = 'Conoce al equipo de Fierro Fermat, profesionales comprometi
             </span>
           </div>
 
-          <!-- Deshabilitado: link al detalle (cambiarz div por a para reactivar) -->
-          <div
+          <a
+            href={`/equipo/${miembro.slug}`}
             class="w-full aspect-square mb-4 relative group block"
           >
             <img
@@ -37,7 +37,7 @@ const description = 'Conoce al equipo de Fierro Fermat, profesionales comprometi
               class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300"
               loading="lazy"
             />
-          </div>
+          </a>
 
           <div class="flex-1 flex flex-col">
             <a
