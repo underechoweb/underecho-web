@@ -50,6 +50,11 @@ const pageDescription = area.description;
         <p class="text-xl text-gray-700 leading-relaxed">
           {area.description}
         </p>
+        {
+          area.parrafosAdicionales?.map((parrafo) => (
+            <p class="text-xl text-gray-700 leading-relaxed mt-4">{parrafo}</p>
+          ))
+        }
       </header>
 
       <section class="mt-12">

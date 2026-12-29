@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   lang: 'es',
   locale: 'es_CO',
   author: 'Fierro Fermat',
-  ogImage: '/og-image.jpg',
+  ogImage: '/og-image-v2.jpg',
   logo: '/logo-512.png',
   whatsappNumber: WHATSAPP_NUMBER,
   whatsappUrl: `https://wa.me/${WHATSAPP_NUMBER}`,
