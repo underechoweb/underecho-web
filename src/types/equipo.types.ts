@@ -7,9 +7,9 @@ export interface MiembroEquipo {
   slug                   : string;
   name                   : string;
   cargo                  : string;
-  area                   : string;
-  telefono               : string;
-  email                  : string;
+  area?                  : string;
+  telefono?              : string;
+  email?                 : string;
   foto                   : string;
   experienciaAcademica   : string;
   experienciaProfesional : string;
